@@ -1,0 +1,189 @@
+.main{
+    border: 2px solid black;
+    background-color:cyan;
+    
+    width: 1000px;
+    height: 800px;
+    margin: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow:hidden ; 
+}
+.cloud{
+    border: 2px ;
+  
+    position: relative;
+    
+    height: 300px;
+   
+}
+
+.image{
+    position: absolute;
+     display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   justify-content: center;
+    
+   
+     
+    width: 200px;
+    height: 100px;
+    animation: image 5s linear infinite;
+    z-index: 3;
+    
+    
+    
+    
+}
+.image2{
+    border: 2px ;
+     width: 200px;
+    height: 100px;
+    top:150px;
+      position: absolute;
+     display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   justify-content: center;
+    animation: image 7s linear infinite;
+    z-index: 3;
+
+}
+.image3{
+       border: 2px ;
+     width: 200px;
+    height: 100px;
+    top:200px;
+      position: absolute;
+     display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+   justify-content: center;
+    animation: image 6s linear infinite;
+    z-index: 3;
+}
+.sun{
+    border: 2px ;
+    
+    height: 100px ;
+    position: relative;
+    left: 100px;
+    display: flex;
+    justify-content: center;
+    
+   
+}
+.sun1{
+    border: 2px ;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+    position: relative;
+    
+    border-radius: 100px;
+    
+  
+    
+    
+   
+}
+.mon{
+    border: 2px ;
+    height: 400px;
+    display: flex;
+    
+    justify-content: center;
+    align-items: flex-end;
+    
+     overflow: hidden;
+}
+.mon1{
+    border: 2px solid black;
+    background-color: blue;
+    width: 300px;
+    height: 300px;
+    rotate: 45deg;
+    position: relative;
+    top: 150px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    
+   
+}
+
+.mon2{
+    border: 2px solid black;
+    background-color: blue;
+    width: 250px;
+    height: 250px;
+    rotate: 45deg;
+     position: relative;
+    top: 150px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.mon3{
+    border: 2px solid black;
+    background-color: blue;
+    width: 300px;
+    height: 300px;
+    rotate: 45deg;
+     position: relative;
+    top: 150px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.main:hover .sun1{
+    animation: sun1 10s  ease infinite;
+}
+@keyframes sun1{
+    0%{
+        top: 0;
+        background-color: yellow;
+    }
+ 
+   
+  
+  
+    50%{
+        background-color: yellow;
+    }
+    100%{
+        top: 680px; 
+        background-color: orangered;
+    }
+
+}
+
+.main:hover .image{
+    animation: image 5s  linear infinite;
+}
+@keyframes image{
+    from{
+        left: 0px;
+    }
+   to{
+    left: 1000px;
+   }
+
+}
+
+
+.main:hover .image2{
+    animation: image2 5s  linear infinite;
+}
+@keyframes image2{
+    from{
+        right: 0px;
+    }
+   to{
+    right: 1000px;
+   }
+}
